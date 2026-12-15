@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — ToolKitty & sks.dev</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        darkbg: '#090d16',
+                        cardbg: '#111827',
+                        cardborder: '#1f293d',
+                    },
+                    fontFamily: {
+                        mono: ['JetBrains Mono', 'Fira Code', 'monospace'],
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #090d16; color: #f3f4f6; }
+        .font-mono { font-family: 'JetBrains Mono', monospace; }
+    </style>
+</head>
+<body class="bg-darkbg text-gray-100 min-h-screen flex flex-col selection:bg-emerald-500 selection:text-black">
+
+    <!-- Top Navigation -->
+    <header class="w-full border-b border-gray-800/80 bg-darkbg/80 backdrop-blur-md sticky top-0 z-40">
+        <div class="max-w-4xl mx-auto px-6 h-16 flex items-center justify-between">
+            <a href="/" class="flex items-center space-x-3">
+                <div class="w-3 h-3 rounded-full bg-emerald-500"></div>
+                <span class="font-mono font-bold text-lg tracking-tight text-white">sks<span class="text-emerald-400">.dev</span></span>
+            </a>
+            <a href="/" class="text-xs font-mono px-3.5 py-1.5 rounded-lg border border-gray-700 hover:border-emerald-500 hover:text-emerald-400 transition-all bg-gray-900/50">
+                ← cd ~
+            </a>
+        </div>
+    </header>
+
+    <!-- Policy Content -->
+    <main class="flex-grow max-w-4xl mx-auto px-6 py-12 md:py-16 w-full space-y-8">
+        <div class="space-y-3 border-b border-gray-800 pb-6">
+            <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-emerald-950/40 border border-emerald-800/50 text-emerald-400 text-xs font-mono">
+                <span>LEGAL // PRIVACY_POLICY.MD</span>
+            </div>
+            <h1 class="text-3xl md:text-4xl font-extrabold text-white">Privacy Policy — ToolKitty</h1>
+            <p class="text-xs font-mono text-gray-400">Developer: SKS (sks.dev) &bull; Effective Date: December 15, 2026</p>
+        </div>
+
+        <section class="bg-cardbg border border-cardborder rounded-2xl p-6 md:p-8 space-y-6 text-gray-300 text-sm md:text-base leading-relaxed">
+            <div class="space-y-2">
+                <h2 class="text-lg font-bold font-mono text-white"><span class="text-emerald-400">01.</span> Overview &amp; Local-First Architecture</h2>
+                <p>
+                    <strong>ToolKitty: All-in-One Utility</strong> (package <code>dev.sks.toolkitty</code>), developed and published by <strong>SKS (sks.dev)</strong>, is built on a local-first, privacy-respecting architecture. The app requires no account registration, collects no personal user profiles, and stores all user preferences, saved measurements, alarms, timers, and tool history exclusively on your device.
+                </p>
+            </div>
+
+            <div class="space-y-2">
+                <h2 class="text-lg font-bold font-mono text-white"><span class="text-emerald-400">02.</span> Device Sensors &amp; Permissions</h2>
+                <p>
+                    Certain hardware tools request runtime permissions strictly when you actively use those specific features. All sensor readings are processed locally in real time and are never transmitted to external servers controlled by sks.dev:
+                </p>
+                <ul class="list-disc pl-5 space-y-1.5 text-gray-400">
+                    <li><strong>Camera:</strong> Used locally for the AR Ruler, Magnifier, Flashlight, and QR/Barcode Scanner. No photos or video feeds are uploaded.</li>
+                    <li><strong>Microphone:</strong> Used locally to measure ambient decibel levels in the Sound Meter tool. Audio is never recorded or stored.</li>
+                    <li><strong>Motion, Magnetometer &amp; Environmental Sensors:</strong> Used locally for the Compass, Bubble Level, Step/Motion tools, and sensor diagnostics.</li>
+                    <li><strong>Alarms, Notifications &amp; Foreground Services:</strong> Used solely to run user-initiated timers, stopwatches, and alarms reliably.</li>
+                </ul>
+            </div>
+
+            <div class="space-y-2">
+                <h2 class="text-lg font-bold font-mono text-white"><span class="text-emerald-400">03.</span> Third-Party Services (Ads &amp; In-App Purchases)</h2>
+                <p>
+                    While ToolKitty itself does not collect or sell personal data, the free ad-supported version integrates trusted third-party SDKs that may process technical identifiers (such as your device's Advertising ID, IP address, and purchase tokens) in accordance with their own privacy policies:
+                </p>
+                <ul class="list-disc pl-5 space-y-1.5 text-gray-400">
+                    <li><strong>Google AdMob:</strong> Displays optional rewarded and banner ads in the free tier. Learn more at <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">Google Privacy &amp; Terms</a>.</li>
+                    <li><strong>Google Play Billing &amp; RevenueCat:</strong> Processes optional one-time in-app purchases (such as the Lifetime Ad-Free unlock) and verifies purchase entitlement status anonymously. Learn more at <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">RevenueCat Privacy Policy</a>.</li>
+                </ul>
+            </div>
+
+            <div class="space-y-2">
+                <h2 class="text-lg font-bold font-mono text-white"><span class="text-emerald-400">04.</span> Data Retention &amp; Deletion</h2>
+                <p>
+                    Because ToolKitty does not maintain user accounts or cloud databases, all local app data remains under your control on your device and can be erased at any time by clearing the app's storage in Android settings or uninstalling the application.
+                </p>
+            </div>
+
+            <div class="space-y-2">
+                <h2 class="text-lg font-bold font-mono text-white"><span class="text-emerald-400">05.</span> Children's Privacy</h2>
+                <p>
+                    ToolKitty is a general-purpose utility application and is not directed toward children under the age of 13. We do not knowingly collect personal information from children.
+                </p>
+            </div>
+
+            <div class="space-y-2">
+                <h2 class="text-lg font-bold font-mono text-white"><span class="text-emerald-400">06.</span> Contact</h2>
+                <p>
+                    If you have any questions regarding this Privacy Policy or ToolKitty's data practices, contact us at:
+                    <a href="mailto:sami@sks.dev" class="text-emerald-400 font-mono hover:underline">sami@sks.dev</a>.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="w-full border-t border-gray-800/80 bg-darkbg py-8 mt-auto">
+        <div class="max-w-4xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between text-xs font-mono text-gray-500 space-y-4 sm:space-y-0">
+            <div>© 2026 sks.dev. All rights reserved.</div>
+            <a href="/" class="hover:text-emerald-400 transition-colors">Back to sks.dev</a>
+        </div>
+    </footer>
+
+</body>
+</html>
