@@ -99,8 +99,8 @@
 
             <!-- Quick Action buttons -->
             <div class="flex items-center space-x-3">
-                <a href="/privacy.html" class="text-xs font-mono px-3 py-1.5 rounded-lg text-gray-400 hover:text-emerald-400 transition-colors">
-                    privacy
+                <a href="#active-workstream" class="text-xs font-mono px-3 py-1.5 rounded-lg text-gray-400 hover:text-emerald-400 transition-colors">
+                    apps
                 </a>
                 <button onclick="scrollToContact()" class="text-xs font-mono px-3.5 py-1.5 rounded-lg border border-gray-700 hover:border-emerald-500 hover:text-emerald-400 transition-all bg-gray-900/50">
                     ./contact.sh
@@ -158,7 +158,7 @@
         </section>
 
         <!-- Current Status & Active Projects Section -->
-        <section class="space-y-6">
+        <section id="active-workstream" class="space-y-6">
             <div class="flex items-center justify-between">
                 <h2 class="text-xl font-bold font-mono tracking-tight text-white flex items-center space-x-2">
                     <span class="text-emerald-400">#</span>
@@ -168,7 +168,7 @@
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <!-- Project Card 1 -->
+                <!-- Project Card 1: ToolKitty -->
                 <div class="bg-cardbg border border-cardborder rounded-2xl p-6 hover:border-emerald-500/50 transition-all duration-300 group flex flex-col justify-between">
                     <div>
                         <div class="flex items-center justify-between mb-4">
@@ -189,20 +189,62 @@
                     </div>
                 </div>
 
-                <!-- Project Card 2 -->
+                <!-- Project Card 2: GearWear -->
                 <div class="bg-cardbg border border-cardborder rounded-2xl p-6 hover:border-cyan-500/50 transition-all duration-300 group flex flex-col justify-between">
                     <div>
                         <div class="flex items-center justify-between mb-4">
-                            <span class="px-2.5 py-1 rounded-md bg-cyan-500/10 text-cyan-400 text-xs font-mono font-medium border border-cyan-500/20">Architecture & Native</span>
-                            <i class="fa-solid fa-server text-gray-600 group-hover:text-cyan-400 transition-colors"></i>
+                            <span class="px-2.5 py-1 rounded-md bg-cyan-500/10 text-cyan-400 text-xs font-mono font-medium border border-cyan-500/20">Flutter / Dart</span>
+                            <i class="fa-solid fa-bicycle text-gray-600 group-hover:text-cyan-400 transition-colors"></i>
                         </div>
-                        <h3 class="text-lg font-bold text-white mb-2 group-hover:text-cyan-400 transition-colors">Modular Core Frameworks</h3>
+                        <h3 class="text-lg font-bold text-white mb-2 group-hover:text-cyan-400 transition-colors">GearWear — Bike Component Tracker</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                            Offline-first bicycle and e-bike maintenance tracker with wear alerts, interactive component diagrams, quick ride logging, and on-device photo cutout.
+                        </p>
+                    </div>
+                    <div class="flex items-center justify-between text-xs font-mono text-gray-500 pt-3 border-t border-gray-800">
+                        <div class="flex items-center space-x-2">
+                            <i class="fa-solid fa-circle text-[8px] text-cyan-500"></i>
+                            <span>Internal Testing</span>
+                        </div>
+                        <a href="/gearwear-privacy.html" class="text-cyan-400 hover:underline">Privacy Policy →</a>
+                    </div>
+                </div>
+
+                <!-- Project Card 3: Bible / Text Reader -->
+                <div class="bg-cardbg border border-cardborder rounded-2xl p-6 hover:border-blue-500/50 transition-all duration-300 group flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-2.5 py-1 rounded-md bg-blue-500/10 text-blue-400 text-xs font-mono font-medium border border-blue-500/20">Flutter / SQLite</span>
+                            <i class="fa-solid fa-book-open text-gray-600 group-hover:text-blue-400 transition-colors"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2 group-hover:text-blue-400 transition-colors">Offline Bible & Text Reader</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                            Fast, offline-first SQLite text reader featuring eye-comfort themes, book and chapter navigation, clean public-domain texts, and synchronized audio support.
+                        </p>
+                    </div>
+                    <div class="flex items-center justify-between text-xs font-mono text-gray-500 pt-3 border-t border-gray-800">
+                        <div class="flex items-center space-x-2">
+                            <i class="fa-solid fa-circle text-[8px] text-blue-500"></i>
+                            <span>In Development</span>
+                        </div>
+                        <a href="/bible-privacy.html" class="text-blue-400 hover:underline">Privacy Policy →</a>
+                    </div>
+                </div>
+
+                <!-- Project Card 4: Modular Core Frameworks -->
+                <div class="bg-cardbg border border-cardborder rounded-2xl p-6 hover:border-gray-500/50 transition-all duration-300 group flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-2.5 py-1 rounded-md bg-gray-500/10 text-gray-300 text-xs font-mono font-medium border border-gray-500/20">Architecture & Native</span>
+                            <i class="fa-solid fa-server text-gray-600 group-hover:text-gray-300 transition-colors"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2 group-hover:text-gray-200 transition-colors">Modular Core Frameworks</h3>
                         <p class="text-gray-400 text-sm leading-relaxed mb-4">
                             Building maintainable domain-driven codebases, native Kotlin/Android platform channels, and deterministic local state architectures.
                         </p>
                     </div>
                     <div class="flex items-center space-x-2 text-xs font-mono text-gray-500 pt-3 border-t border-gray-800">
-                        <i class="fa-solid fa-circle text-[8px] text-cyan-500"></i>
+                        <i class="fa-solid fa-circle text-[8px] text-gray-400"></i>
                         <span>Status: Stable / Iterating</span>
                     </div>
                 </div>
@@ -272,9 +314,10 @@
             <div>
                 © 2026 sks.dev. All rights reserved.
             </div>
-            <div class="flex items-center space-x-6">
-                <a href="/privacy.html" class="hover:text-emerald-400 transition-colors">Privacy Policy</a>
-                <span>v1.0.4-stable</span>
+            <div class="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
+                <a href="/privacy.html" class="hover:text-emerald-400 transition-colors">ToolKitty Privacy</a>
+                <a href="/gearwear-privacy.html" class="hover:text-cyan-400 transition-colors">GearWear Privacy</a>
+                <a href="/bible-privacy.html" class="hover:text-blue-400 transition-colors">Bible Privacy</a>
                 <span class="text-emerald-500/80">secure connection</span>
             </div>
         </div>
