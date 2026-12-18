@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — GearWear &amp; sks.dev</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        darkbg: '#090d16',
+                        cardbg: '#111827',
+                        cardborder: '#1f293d',
+                    },
+                    fontFamily: {
+                        mono: ['JetBrains Mono', 'Fira Code', 'monospace'],
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #090d16; color: #f3f4f6; }
+        .font-mono { font-family: 'JetBrains Mono', monospace; }
+    </style>
+</head>
+<body class="bg-darkbg text-gray-100 min-h-screen flex flex-col selection:bg-cyan-500 selection:text-black">
+
+    <!-- Top Navigation -->
+    <header class="w-full border-b border-gray-800/80 bg-darkbg/80 backdrop-blur-md sticky top-0 z-40">
+        <div class="max-w-4xl mx-auto px-6 h-16 flex items-center justify-between">
+            <a href="/" class="flex items-center space-x-3">
+                <div class="w-3 h-3 rounded-full bg-cyan-500"></div>
+                <span class="font-mono font-bold text-lg tracking-tight text-white">sks<span class="text-cyan-400">.dev</span></span>
+            </a>
+            <a href="/" class="text-xs font-mono px-3.5 py-1.5 rounded-lg border border-gray-700 hover:border-cyan-500 hover:text-cyan-400 transition-all bg-gray-900/50">
+                ← cd ~
+            </a>
+        </div>
+    </header>
+
+    <!-- Policy Content -->
+    <main class="flex-grow max-w-4xl mx-auto px-6 py-12 md:py-16 w-full space-y-8">
+        <div class="space-y-3 border-b border-gray-800 pb-6">
+            <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-cyan-950/40 border border-cyan-800/50 text-cyan-400 text-xs font-mono">
+                <span>LEGAL // GEARWEAR_PRIVACY.MD</span>
+            </div>
+            <h1 class="text-3xl md:text-4xl font-extrabold text-white">GearWear Privacy Policy</h1>
+            <p class="text-xs font-mono text-gray-400">Developer: dev.sks (sks.dev) &bull; Package: <code>dev.sks.gearwear</code> &bull; Effective &amp; Last Updated: December 18, 2026</p>
+        </div>
+
+        <section class="bg-cardbg border border-cardborder rounded-2xl p-6 md:p-8 space-y-6 text-gray-300 text-sm md:text-base leading-relaxed">
+            <!-- Summary Callout -->
+            <div class="bg-cyan-950/20 border border-cyan-800/40 rounded-xl p-4 md:p-5 space-y-2">
+                <h2 class="text-base font-bold font-mono text-cyan-400">Privacy at a Glance</h2>
+                <ul class="list-disc pl-5 space-y-1 text-gray-300 text-sm md:text-base">
+                    <li>Offline-first: No account required and no developer cloud servers.</li>
+                    <li>Your bikes, specs, service logs, and photos stay on your device.</li>
+                    <li>Bike background cutouts run 100% on-device via Google ML Kit.</li>
+                    <li>Network access is used only for optional rewarded ads (AdMob), Pro Lifetime purchases/restores (RevenueCat &amp; Play/App Store), native store reviews, and ML model delivery.</li>
+                </ul>
+            </div>
+
+            <div class="space-y-3">
+                <h2 class="text-lg font-bold font-mono text-white"><span class="text-cyan-400">01.</span> Overview &amp; Data Controller</h2>
+                <p>
+                    This Privacy Policy explains how dev.sks ("we", "us", or "our") handles information when you use the GearWear mobile and desktop application (package identifier: <code>dev.sks.gearwear</code>, the "App").
+                </p>
+                <p>
+                    GearWear is built with an offline-first architecture. We do not require account registration, we do not operate cloud servers to store your garage data, and we do not collect first-party behavioral analytics or crash telemetry on our own servers.
+                </p>
+            </div>
+
+            <div class="space-y-3">
+                <h2 class="text-lg font-bold font-mono text-white"><span class="text-cyan-400">02.</span> Information Stored Locally on Your Device</h2>
+                <p>
+                    All garage records you enter are stored exclusively on your device in the App’s private storage:
+                </p>
+                <ul class="list-disc pl-5 space-y-1.5 text-gray-400">
+                    <li><strong>Garage Database (SQLite):</strong> Bike profiles and types, odometer readings, ride distance logs, e-bike battery charge cycles, component wear entries, service and replacement history, maintenance costs, custom torque/pressure/dimension specs, notes, and visual diagram hotspot coordinates.</li>
+                    <li><strong>App Preferences (SharedPreferences):</strong> Distance unit (km/mi), pressure unit (bar/psi), display currency symbol, last selected bike, "Keep Screen Awake" workshop preference, locally cached Pro Lifetime unlock status, and a local maintenance counter used solely to trigger the one-time native store review prompt.</li>
+                    <li><strong>Bike Photos &amp; Showroom Cutouts:</strong> Optional side-profile bike photos and transparent cutout PNGs you capture or select are saved strictly inside the App’s local documents directory on your device.</li>
+                </ul>
+            </div>
+
+            <div class="space-y-3">
+                <h2 class="text-lg font-bold font-mono text-white"><span class="text-cyan-400">03.</span> Device Permissions &amp; On-Device Processing</h2>
+                <p>
+                    We request only the minimum system permissions needed for features you choose to use:
+                </p>
+                <ul class="list-disc pl-5 space-y-1.5 text-gray-400">
+                    <li><strong>Camera (Optional):</strong> Used solely when you choose to take a photo of your bike inside the App. Audio recording is disabled, and camera frames are never uploaded to our servers.</li>
+                    <li><strong>Photos &amp; File Access (Optional):</strong> Used only when you select an existing bike image from your device library or choose a file location to export or restore a JSON backup.</li>
+                    <li><strong>On-Device Background Removal (Google ML Kit):</strong> Bike cutout segmentation runs entirely on your device using Google ML Kit Subject Segmentation. Your bike photos are never uploaded to our servers or to Google for image segmentation. On Android, Google Play Services may download the required on-device ML model over the internet and collect limited technical/API reliability diagnostics under Google’s terms.</li>
+                    <li><strong>Internet &amp; Store Billing:</strong> Used only by the third-party monetization, in-app purchase/restore, native store review, and ML Kit model-download services described in Section 5.</li>
+                    <li><strong>Permissions Not Requested:</strong> GearWear does not request GPS/location, microphone, contacts, call/SMS, or background activity tracking permissions.</li>
+                </ul>
+            </div>
+
+            <div class="space-y-3">
+                <h2 class="text-lg font-bold font-mono text-white"><span class="text-cyan-400">04.</span> User-Initiated Exports &amp; Sharing</h2>
+                <p>
+                    You can export your garage records at any time as a local JSON backup file or an offline PDF maintenance report. Both files are generated locally on your device.
+                </p>
+                <p>
+                    Exported files leave your device only if and when you explicitly save them to a cloud drive, print them, or share them through your operating system’s share sheet. Once exported or shared by you, those files are governed by the privacy and security practices of the destination service or recipient you selected.
+                </p>
+            </div>
+
+            <div class="space-y-3">
+                <h2 class="text-lg font-bold font-mono text-white"><span class="text-cyan-400">05.</span> Third-Party Services &amp; Automatically Processed Data</h2>
+                <p>
+                    On Android and iOS builds, GearWear integrates trusted third-party SDKs to deliver optional rewarded ads, process the optional one-time GearWear Pro Lifetime unlock, prompt for store reviews, and deliver the on-device ML cutout model. These providers act as independent controllers or processors under their own privacy policies:
+                </p>
+                <ul class="list-disc pl-5 space-y-1.5 text-gray-400">
+                    <li><strong>Google AdMob (Rewarded Ads — Free Tier):</strong> Used on the free tier to offer optional rewarded ads (for example, to unlock PDF exports, backup exports, or e-bike battery cycle tracking). Google and its advertising partners may automatically process device identifiers (such as Android Advertising ID or iOS IDFA where authorized), IP address, approximate location inferred from IP, device/OS characteristics, ad impressions/interactions, and diagnostic/fraud-prevention telemetry. Upgrading to GearWear Pro Lifetime disables ad loading and display in the App. You can limit ad personalization or reset/delete your Advertising ID in your device settings (Android: Settings &gt; Google &gt; Ads; iOS: Settings &gt; Privacy &amp; Security &gt; Tracking / Apple Advertising) or via Google Ads Settings.</li>
+                    <li><strong>RevenueCat &amp; App Store Billing (Google Play / Apple):</strong> Used to process and validate the optional one-time GearWear Pro Lifetime purchase (product ID: <code>gearwear_pro_lifetime</code>) and restore purchases across reinstalls or devices. RevenueCat processes an anonymous app user ID, store purchase receipts/tokens, product/entitlement status, and basic device/app version metadata. Payment cards and billing details are processed exclusively by Google Play or Apple — neither GearWear nor RevenueCat ever sees your payment card information.</li>
+                    <li><strong>Google Play / Apple In-App Review:</strong> After you log your third component maintenance event, the App may ask the operating system once to display the native store rating dialog. Any rating or review you submit is governed by Google Play’s or Apple’s privacy policy.</li>
+                    <li><strong>Google ML Kit (Subject Segmentation):</strong> Provides on-device background removal for bike photos. Model downloads and basic API telemetry are handled by Google Play Services on Android.</li>
+                </ul>
+                <div class="pt-2 border-t border-gray-800 space-y-1.5">
+                    <p class="text-xs font-mono text-gray-500 uppercase tracking-wider">Third-Party Privacy Policies</p>
+                    <ul class="flex flex-wrap gap-x-4 gap-y-1.5 text-xs font-mono">
+                        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:underline">Google Privacy Policy</a></li>
+                        <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:underline">Google Partner App Data</a></li>
+                        <li><a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:underline">Google Ads Settings</a></li>
+                        <li><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:underline">RevenueCat Privacy Policy</a></li>
+                        <li><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:underline">Apple Privacy Policy</a></li>
+                        <li><a href="https://developers.google.com/ml-kit/terms" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:underline">Google ML Kit Terms</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="space-y-3">
+                <h2 class="text-lg font-bold font-mono text-white"><span class="text-cyan-400">06.</span> Legal Bases for Processing (EEA, UK &amp; Switzerland)</h2>
+                <p>
+                    If you are located in the European Economic Area (EEA), the United Kingdom, or Switzerland, processing occurs under the following legal bases pursuant to the GDPR / UK GDPR:
+                </p>
+                <ul class="list-disc pl-5 space-y-1.5 text-gray-400">
+                    <li><strong>Performance of a Contract (Art. 6(1)(b)):</strong> Storing your garage records locally on your device, generating reports/backups at your request, and verifying or restoring your GearWear Pro Lifetime entitlement via Google Play, Apple, and RevenueCat.</li>
+                    <li><strong>Consent (Art. 6(1)(a)):</strong> Optional camera and photo-library access granted via operating-system prompts, and personalized advertising or tracking where required by law. You may withdraw consent at any time via your device settings without affecting prior lawful processing.</li>
+                    <li><strong>Legitimate Interests (Art. 6(1)(f)):</strong> Preventing ad and purchase fraud, maintaining SDK reliability, and supporting the free tier through optional non-personalized rewarded ads.</li>
+                </ul>
+            </div>
+
+            <div class="space-y-3">
+                <h2 class="text-lg font-bold font-mono text-white"><span class="text-cyan-400">07.</span> Data Retention &amp; Deletion</h2>
+                <ul class="list-disc pl-5 space-y-1.5 text-gray-400">
+                    <li><strong>Local Garage Data:</strong> Retained only on your device for as long as you keep it. You can edit or delete individual bikes, components, service entries, specs, or photos inside the App at any time, or erase all local data immediately by clearing App storage in system settings or uninstalling GearWear.</li>
+                    <li><strong>Purchase &amp; Entitlement Records:</strong> Retained by Google Play, Apple, and RevenueCat as necessary to honor your lifetime purchase, enable purchase restoration, prevent fraud, and satisfy tax and accounting obligations.</li>
+                    <li><strong>Advertising Data:</strong> Retained by Google and its advertising partners in accordance with Google’s retention policies. You can reset or delete your device Advertising ID at any time.</li>
+                </ul>
+            </div>
+
+            <div class="space-y-3">
+                <h2 class="text-lg font-bold font-mono text-white"><span class="text-cyan-400">08.</span> Your Privacy Rights</h2>
+                <p>
+                    Because GearWear stores your garage data locally with no user accounts, you have direct on-device control to access, correct, export (port via JSON or PDF), and erase your garage records at any time.
+                </p>
+                <ul class="list-disc pl-5 space-y-1.5 text-gray-400">
+                    <li><strong>EEA, UK &amp; Swiss Residents (GDPR / UK GDPR):</strong> You have the right to request access, rectification, erasure, restriction of processing, data portability, to object to processing based on legitimate interests, to withdraw consent at any time, and to lodge a complaint with your local data protection supervisory authority.</li>
+                    <li><strong>California Residents (CCPA / CPRA):</strong> You have the right to know what personal information is collected, request deletion or correction, opt out of the "sale" or "sharing" of personal information, and not be discriminated against for exercising your rights. GearWear does not sell your personal information for monetary compensation. On the free tier, certain ad-network data processed by Google AdMob may constitute "sharing" for cross-context behavioral advertising under California law; you may opt out by limiting ad tracking or deleting your Advertising ID in your device settings, adjusting Google Ads Settings, or upgrading to GearWear Pro Lifetime.</li>
+                    <li><strong>Exercising Rights for Third-Party SDKs:</strong> Because we do not store personal profiles or ad identifiers on our own servers, requests regarding advertising or store billing data can be exercised directly through your Google, Apple, or device privacy settings, or by contacting us for assistance.</li>
+                </ul>
+            </div>
+
+            <div class="space-y-3">
+                <h2 class="text-lg font-bold font-mono text-white"><span class="text-cyan-400">09.</span> International Data Transfers</h2>
+                <p>
+                    Your local garage database and bike photos remain on your device. Third-party SDK providers (Google, RevenueCat, and Apple) may process technical, advertising, or purchase metadata on servers located in the United States or other jurisdictions outside your country of residence. Where required by law, these transfers rely on recognized legal safeguards such as Standard Contractual Clauses (SCCs) or applicable adequacy frameworks (including the EU-U.S. Data Privacy Framework).
+                </p>
+            </div>
+
+            <div class="space-y-3">
+                <h2 class="text-lg font-bold font-mono text-white"><span class="text-cyan-400">10.</span> Children’s Privacy</h2>
+                <p>
+                    GearWear is a general-audience bicycle and e-bike maintenance utility and is not directed to children under the age of 13 (or under the age of 16 in the EEA/UK where higher digital consent thresholds apply). We do not knowingly collect personal information from children. If you believe a child has provided personal data through a third-party service used in the App, please contact us so we can help address it.
+                </p>
+            </div>
+
+            <div class="space-y-3">
+                <h2 class="text-lg font-bold font-mono text-white"><span class="text-cyan-400">11.</span> Data Security</h2>
+                <p>
+                    Local garage databases, preferences, and photos are stored inside your device’s app-private sandbox and protected by your operating system’s security controls (such as device passcode, biometrics, and hardware-backed storage encryption).
+                </p>
+                <p>
+                    Network requests made by integrated third-party SDKs (Google AdMob, RevenueCat, Google Play, Apple, and ML Kit) use HTTPS/TLS encryption in transit. Please note that JSON backup files and PDF reports you export are unencrypted files once saved outside the App; store and share them securely.
+                </p>
+            </div>
+
+            <div class="space-y-3">
+                <h2 class="text-lg font-bold font-mono text-white"><span class="text-cyan-400">12.</span> Policy Changes &amp; Contact Us</h2>
+                <p>
+                    We may update this Privacy Policy from time to time to reflect changes in GearWear’s features, third-party SDKs, or applicable laws. The Effective Date at the top of this screen indicates when the policy was last revised, and updates take effect when published in an App release.
+                </p>
+                <p>
+                    If you have questions about this Privacy Policy or wish to exercise your privacy rights, contact the developer / data controller:
+                </p>
+                <ul class="list-none space-y-1 text-gray-300 font-mono text-sm">
+                    <li><span class="text-gray-500">Developer / Data Controller:</span> dev.sks</li>
+                    <li><span class="text-gray-500">Application:</span> GearWear (<code>dev.sks.gearwear</code>)</li>
+                    <li><span class="text-gray-500">Contact Email:</span> <a href="mailto:sami@sks.dev" class="text-cyan-400 hover:underline">sami@sks.dev</a></li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="w-full border-t border-gray-800/80 bg-darkbg py-8 mt-auto">
+        <div class="max-w-4xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between text-xs font-mono text-gray-500 space-y-4 sm:space-y-0">
+            <div>&copy; 2026 sks.dev. All rights reserved.</div>
+            <a href="/" class="hover:text-cyan-400 transition-colors">Back to sks.dev</a>
+        </div>
+    </footer>
+
+</body>
+</html>
