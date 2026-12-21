@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — LogOut &amp; sks.dev</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        darkbg: '#090d16',
+                        cardbg: '#111827',
+                        cardborder: '#1f293d',
+                    },
+                    fontFamily: {
+                        mono: ['JetBrains Mono', 'Fira Code', 'monospace'],
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #090d16; color: #f3f4f6; }
+        .font-mono { font-family: 'JetBrains Mono', monospace; }
+    </style>
+</head>
+<body class="bg-darkbg text-gray-100 min-h-screen flex flex-col selection:bg-amber-500 selection:text-black">
+
+    <!-- Top Navigation -->
+    <header class="w-full border-b border-gray-800/80 bg-darkbg/80 backdrop-blur-md sticky top-0 z-40">
+        <div class="max-w-4xl mx-auto px-6 h-16 flex items-center justify-between">
+            <a href="/" class="flex items-center space-x-3">
+                <div class="w-3 h-3 rounded-full bg-amber-500"></div>
+                <span class="font-mono font-bold text-lg tracking-tight text-white">sks<span class="text-amber-400">.dev</span></span>
+            </a>
+            <a href="/" class="text-xs font-mono px-3.5 py-1.5 rounded-lg border border-gray-700 hover:border-amber-500 hover:text-amber-400 transition-all bg-gray-900/50">
+                ← cd ~
+            </a>
+        </div>
+    </header>
+
+    <!-- Policy Content -->
+    <main class="flex-grow max-w-4xl mx-auto px-6 py-12 md:py-16 w-full space-y-8">
+        <div class="space-y-3 border-b border-gray-800 pb-6">
+            <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-amber-950/40 border border-amber-800/50 text-amber-400 text-xs font-mono">
+                <span>LEGAL // LOGOUT_PRIVACY.MD</span>
+            </div>
+            <h1 class="text-3xl md:text-4xl font-extrabold text-white">LogOut Privacy Policy</h1>
+            <p class="text-xs font-mono text-gray-400">Developer: SKS (sks.dev) &bull; Package: <code>dev.sks.logout</code> &bull; Effective &amp; Last Updated: December 21, 2026</p>
+        </div>
+
+        <section class="bg-cardbg border border-cardborder rounded-2xl p-6 md:p-8 space-y-6 text-gray-300 text-sm md:text-base leading-relaxed">
+            <!-- Summary Callout -->
+            <div class="bg-amber-950/20 border border-amber-800/40 rounded-xl p-4 md:p-5 space-y-2">
+                <h2 class="text-base font-bold font-mono text-amber-400">Privacy at a Glance</h2>
+                <ul class="list-disc pl-5 space-y-1 text-gray-300 text-sm md:text-base">
+                    <li>Offline-first: No account required and no developer cloud servers.</li>
+                    <li>All soundscapes and ambient noise are synthesized or played 100% locally on your device.</li>
+                    <li>Your saved mixes, sleep timers, and display preferences never leave your phone.</li>
+                    <li>Network access is used only for optional rewarded ads (AdMob) and the optional one-time Pro Lifetime unlock (Google Play / RevenueCat).</li>
+                </ul>
+            </div>
+
+            <div class="space-y-3">
+                <h2 class="text-lg font-bold font-mono text-white"><span class="text-amber-400">01.</span> Overview &amp; Data Controller</h2>
+                <p>
+                    This Privacy Policy explains how SKS ("we", "us", or "our") handles information when you use the LogOut mobile application (package identifier: <code>dev.sks.logout</code>, the "App").
+                </p>
+                <p>
+                    LogOut is built with an offline-first architecture for sleep and focus. We do not require account registration, we do not operate cloud servers to store your usage or sleep habits, and we do not collect first-party analytics or crash telemetry on our own servers.
+                </p>
+            </div>
+
+            <div class="space-y-3">
+                <h2 class="text-lg font-bold font-mono text-white"><span class="text-amber-400">02.</span> Information Stored Locally on Your Device</h2>
+                <p>
+                    All settings and preferences you configure are stored exclusively in private application storage on your device:
+                </p>
+                <ul class="list-disc pl-5 space-y-1.5 text-gray-400">
+                    <li><strong>Soundscape &amp; Mix Preferences:</strong> Selected noise profiles, channel volume levels, saved custom mixes, and fade-out behavior.</li>
+                    <li><strong>Timer &amp; Display Settings:</strong> Sleep timer durations, night-mode theme preferences, and locally cached Pro Lifetime unlock status.</li>
+                </ul>
+                <p>
+                    This data stays on your device and is not accessible to the developer. Depending on your operating system settings (such as Android Auto Backup), your device may include local app preferences in your personal backup under your platform provider's privacy policy.
+                </p>
+            </div>
+
+            <div class="space-y-3">
+                <h2 class="text-lg font-bold font-mono text-white"><span class="text-amber-400">03.</span> Device Permissions &amp; On-Device Audio</h2>
+                <p>
+                    LogOut generates and plays all ambient audio locally on your device without streaming from external servers. We request only the minimum system permissions required for reliable playback:
+                </p>
+                <ul class="list-disc pl-5 space-y-1.5 text-gray-400">
+                    <li><strong>Foreground Service &amp; Media Playback:</strong> Keeps ambient soundscapes and sleep timers running smoothly while your screen is off or you switch apps.</li>
+                    <li><strong>Notifications (Optional):</strong> Displays lock-screen and status-bar media controls so you can pause, adjust, or stop playback without unlocking your phone.</li>
+                    <li><strong>Wake Lock:</strong> Prevents the system from cutting off audio synthesis mid-session while a timer or soundscape is active.</li>
+                    <li><strong>Internet &amp; Store Billing:</strong> Used only by the optional third-party advertising and in-app purchase services described in Section 4.</li>
+                    <li><strong>Permissions Not Requested:</strong> LogOut does not request microphone, camera, location, contacts, call/SMS, or external file access permissions. The App never records audio.</li>
+                </ul>
+            </div>
+
+            <div class="space-y-3">
+                <h2 class="text-lg font-bold font-mono text-white"><span class="text-amber-400">04.</span> Third-Party Services &amp; Automatically Processed Data</h2>
+                <p>
+                    To support the free tier and offer an optional one-time Pro Lifetime unlock, LogOut integrates the following third-party services, which operate under their own privacy policies:
+                </p>
+                <ul class="list-disc pl-5 space-y-1.5 text-gray-400">
+                    <li><strong>Google AdMob (Optional Rewarded Ads — Free Tier):</strong> Used on the free tier for optional rewarded ad unlocks. Google and its partners may process your device's advertising ID, IP address (and approximate location inferred from it), device/OS characteristics, and ad interaction data. Upgrading to Pro Lifetime disables all ad requests in the App. You can manage ad personalization or reset/delete your Advertising ID in your device settings (Android: Settings &rarr; Google &rarr; Ads) or via Google Ads Settings.</li>
+                    <li><strong>RevenueCat &amp; Store Billing (Google Play / Apple):</strong> Used to process and verify the optional one-time Pro Lifetime purchase and restore it across reinstalls or devices. RevenueCat receives your store purchase token, an anonymous app user ID (not linked to your name or email), entitlement status, and basic app/OS version metadata. Payment details are handled exclusively by Google Play or Apple — neither LogOut nor RevenueCat ever sees your payment card information.</li>
+                </ul>
+                <div class="pt-2 border-t border-gray-800 space-y-1.5">
+                    <p class="text-xs font-mono text-gray-500 uppercase tracking-wider">Third-Party Privacy Policies</p>
+                    <ul class="flex flex-wrap gap-x-4 gap-y-1.5 text-xs font-mono">
+                        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">Google Privacy Policy</a></li>
+                        <li><a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">Google Ads Settings</a></li>
+                        <li><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">RevenueCat Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="space-y-3">
+                <h2 class="text-lg font-bold font-mono text-white"><span class="text-amber-400">05.</span> Legal Bases for Processing (EEA, UK &amp; Switzerland)</h2>
+                <p>
+                    If you are located in the European Economic Area (EEA), the United Kingdom, or Switzerland, processing occurs under the following legal bases pursuant to the GDPR / UK GDPR:
+                </p>
+                <ul class="list-disc pl-5 space-y-1.5 text-gray-400">
+                    <li><strong>Performance of a Contract (Art. 6(1)(b)):</strong> Storing your local soundscape settings and verifying or restoring your Pro Lifetime entitlement via Google Play, Apple, and RevenueCat.</li>
+                    <li><strong>Consent (Art. 6(1)(a)):</strong> Optional notifications granted via system prompts, and personalized advertising where required by law. You can withdraw consent at any time in your device or in-app privacy settings.</li>
+                    <li><strong>Legitimate Interests (Art. 6(1)(f)):</strong> Preventing ad and purchase fraud, maintaining SDK reliability, and responding to voluntary support emails.</li>
+                </ul>
+            </div>
+
+            <div class="space-y-3">
+                <h2 class="text-lg font-bold font-mono text-white"><span class="text-amber-400">06.</span> Data Retention &amp; Deletion</h2>
+                <ul class="list-disc pl-5 space-y-1.5 text-gray-400">
+                    <li><strong>Local App Data:</strong> Retained only on your device for as long as you keep the App. You can erase all local settings and saved mixes immediately by clearing App storage in system settings or uninstalling LogOut.</li>
+                    <li><strong>Purchase &amp; Entitlement Records:</strong> Retained by Google Play, Apple, and RevenueCat as necessary to honor your lifetime purchase, enable restoration, and meet legal or tax obligations.</li>
+                    <li><strong>Support Emails:</strong> Deleted once your inquiry has been resolved, unless retention is required by law.</li>
+                </ul>
+            </div>
+
+            <div class="space-y-3">
+                <h2 class="text-lg font-bold font-mono text-white"><span class="text-amber-400">07.</span> Your Privacy Rights</h2>
+                <p>
+                    <strong>EEA, UK &amp; Finland (GDPR / UK GDPR):</strong> You have the right to request access, rectification, erasure, restriction of processing, or data portability, to object to processing, and to withdraw consent at any time. You also have the right to lodge a complaint with your local data protection authority (in Finland: Office of the Data Protection Ombudsman, <a href="https://tietosuoja.fi" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">tietosuoja.fi</a>).
+                </p>
+                <p>
+                    <strong>California Residents (CCPA / CPRA):</strong> We do not sell your personal information. On the free tier, ad-network data processed by Google AdMob may constitute "sharing" under California law; you can opt out by limiting ad tracking or deleting your Advertising ID in your device settings, adjusting Google Ads Settings, or upgrading to Pro Lifetime.
+                </p>
+            </div>
+
+            <div class="space-y-3">
+                <h2 class="text-lg font-bold font-mono text-white"><span class="text-amber-400">08.</span> International Data Transfers</h2>
+                <p>
+                    Your local app preferences remain on your device. Third-party SDK providers (Google and RevenueCat) may process technical, advertising, or purchase metadata on servers located in the United States or other jurisdictions outside your country of residence under recognized legal safeguards such as Standard Contractual Clauses (SCCs) or applicable adequacy frameworks.
+                </p>
+            </div>
+
+            <div class="space-y-3">
+                <h2 class="text-lg font-bold font-mono text-white"><span class="text-amber-400">09.</span> Children's Privacy</h2>
+                <p>
+                    LogOut is a general-audience sleep and focus utility and is not directed to children under 13 (or under 16 in the EEA/UK where higher digital consent thresholds apply). We do not knowingly collect personal information from children. If you believe a child has provided personal data through a third-party service or email, please contact us so we can address it promptly.
+                </p>
+            </div>
+
+            <div class="space-y-3">
+                <h2 class="text-lg font-bold font-mono text-white"><span class="text-amber-400">10.</span> Data Security</h2>
+                <p>
+                    Local preferences and presets are stored inside your device's app-private sandbox and protected by your operating system's security controls. Network requests made by integrated third-party SDKs use HTTPS/TLS encryption in transit.
+                </p>
+            </div>
+
+            <div class="space-y-3">
+                <h2 class="text-lg font-bold font-mono text-white"><span class="text-amber-400">11.</span> Policy Changes &amp; Contact</h2>
+                <p>
+                    We may update this Privacy Policy to reflect changes in LogOut's features, third-party SDKs, or legal requirements. The Effective Date at the top of this page indicates the latest revision.
+                </p>
+                <p>
+                    If you have questions about this Privacy Policy or wish to exercise your privacy rights, contact the developer:
+                </p>
+                <ul class="list-none space-y-1 text-gray-300 font-mono text-sm">
+                    <li><span class="text-gray-500">Developer / Data Controller:</span> SKS (sks.dev)</li>
+                    <li><span class="text-gray-500">Application:</span> LogOut (<code>dev.sks.logout</code>)</li>
+                    <li><span class="text-gray-500">Contact Email:</span> <a href="mailto:sami@sks.dev" class="text-amber-400 hover:underline">sami@sks.dev</a></li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="w-full border-t border-gray-800/80 bg-darkbg py-8 mt-auto">
+        <div class="max-w-4xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between text-xs font-mono text-gray-500 space-y-4 sm:space-y-0">
+            <div>&copy; 2026 sks.dev. All rights reserved.</div>
+            <a href="/" class="hover:text-amber-400 transition-colors">Back to sks.dev</a>
+        </div>
+    </footer>
+
+</body>
+</html>
