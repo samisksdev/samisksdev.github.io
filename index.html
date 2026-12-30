@@ -3,7 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>sks.dev — Software Architecture & Mobile Engineering</title>
+    <title>sks.dev — Offline-First Mobile &amp; Desktop Utilities</title>
+    <meta name="description" content="Independent software development by SKS. Offline-first Android and Windows utilities built with Flutter, Dart, and Kotlin—no accounts, no bloat.">
+
+    <!-- Open Graph / Social Previews -->
+    <meta property="og:title" content="sks.dev — Offline-First Software Utilities">
+    <meta property="og:description" content="ToolKitty, GearWear, Offline Bible Reader, and LogOut. Built with Flutter, Dart, and native Kotlin.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://sks.dev">
+
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -64,7 +72,7 @@
             animation: blink 1s infinite;
         }
         .glow-effect {
-            box-shadow: 0 0 40px -10px rgba(16, 185, 129, 0.15);
+            box-shadow: 0 0 40px -10px rgba(16, 185, 129, 0.12);
         }
     </style>
 </head>
@@ -81,7 +89,7 @@
         <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
             <!-- Brand -->
             <a href="/" class="flex items-center space-x-3">
-                <div class="w-3 h-3 rounded-full bg-emerald-500 animate-pulse"></div>
+                <div class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></div>
                 <span class="font-mono font-bold text-lg tracking-tight text-white">sks<span class="text-emerald-400">.dev</span></span>
             </a>
 
@@ -92,14 +100,14 @@
                     <span class="text-emerald-400">operational</span>
                 </div>
                 <div class="flex items-center space-x-2">
-                    <span class="text-gray-600">location:</span>
-                    <span class="text-gray-300">global // remote</span>
+                    <span class="text-gray-600">stack:</span>
+                    <span class="text-gray-300">flutter // kotlin // sqlite</span>
                 </div>
             </div>
 
             <!-- Quick Action buttons -->
             <div class="flex items-center space-x-3">
-                <a href="#active-workstream" class="text-xs font-mono px-3 py-1.5 rounded-lg text-gray-400 hover:text-emerald-400 transition-colors">
+                <a href="#apps" class="text-xs font-mono px-3 py-1.5 rounded-lg text-gray-400 hover:text-emerald-400 transition-colors">
                     apps
                 </a>
                 <button onclick="scrollToContact()" class="text-xs font-mono px-3.5 py-1.5 rounded-lg border border-gray-700 hover:border-emerald-500 hover:text-emerald-400 transition-all bg-gray-900/50">
@@ -110,86 +118,89 @@
     </header>
 
     <!-- Main Content Container -->
-    <main class="flex-grow max-w-5xl mx-auto px-6 py-12 md:py-20 w-full flex flex-col justify-center space-y-16">
+    <main class="flex-grow max-w-5xl mx-auto px-6 py-10 md:py-16 w-full flex flex-col justify-center space-y-14">
 
         <!-- Hero Section -->
-        <section class="space-y-6">
+        <section class="space-y-5">
             <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-emerald-950/40 border border-emerald-800/50 text-emerald-400 text-xs font-mono">
                 <i class="fa-solid fa-terminal text-[10px]"></i>
-                <span>Independent Software Engineering</span>
+                <span>Independent Software Development</span>
             </div>
 
-            <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight text-white leading-tight">
-                Architecting clean systems & <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 via-cyan-400 to-blue-500">high-performance mobile tools.</span>
+            <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white leading-tight max-w-3xl">
+                Offline-first tools built for <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 via-cyan-400 to-blue-500">speed, privacy, and everyday use.</span>
             </h1>
 
-            <p class="text-lg md:text-xl text-gray-400 max-w-2xl font-normal leading-relaxed">
-                Hi, I'm <strong class="text-gray-200 font-semibold">SKS</strong>. I engineer robust, cross-platform applications and modular mobile utilities with an emphasis on uncompromising performance, clean architecture, and minimalistic design.
+            <p class="text-base md:text-lg text-gray-400 max-w-2xl font-normal leading-relaxed">
+                Hi, I'm <strong class="text-gray-200 font-semibold">SKS</strong>. I build practical Android and Windows apps with Flutter, Dart, and native Kotlin—no forced accounts, no subscriptions, and local-only data by default.
             </p>
 
-            <!-- Interactive Terminal Prompt Box -->
-            <div class="bg-cardbg border border-cardborder rounded-xl p-4 md:p-5 font-mono text-sm shadow-xl glow-effect max-w-2xl">
-                <div class="flex items-center justify-between pb-3 mb-3 border-b border-gray-800 text-xs text-gray-500">
-                    <div class="flex items-center space-x-2">
+            <!-- Compact Terminal Prompt Box -->
+            <div class="bg-cardbg border border-cardborder rounded-xl p-4 font-mono text-xs sm:text-sm shadow-xl glow-effect max-w-xl">
+                <div class="flex items-center justify-between pb-2.5 mb-2.5 border-b border-gray-800 text-[11px] text-gray-500">
+                    <div class="flex items-center space-x-1.5">
                         <div class="w-2.5 h-2.5 rounded-full bg-red-500/80"></div>
                         <div class="w-2.5 h-2.5 rounded-full bg-yellow-500/80"></div>
                         <div class="w-2.5 h-2.5 rounded-full bg-emerald-500/80"></div>
-                        <span class="ml-2 text-gray-400">bash — sks@station:~</span>
+                        <span class="ml-2 text-gray-400">sks@station:~</span>
                     </div>
-                    <span class="text-emerald-400 font-bold">UTF-8</span>
+                    <span class="text-emerald-400/90">offline-first</span>
                 </div>
-                <div class="space-y-2 text-gray-300">
+                <div class="space-y-1.5 text-gray-300">
                     <p class="flex items-center space-x-2">
                         <span class="text-emerald-400 font-bold">➜</span>
                         <span class="text-cyan-400">~</span>
-                        <span class="text-gray-200">whoami</span>
+                        <span>ls ./apps</span>
                     </p>
-                    <p class="text-gray-400 text-xs md:text-sm pl-4 border-l-2 border-emerald-500/30">
-                        Software crafter specializing in Flutter, Dart, native mobile bridges, and offline-first utilities.
-                    </p>
-                    <p class="flex items-center space-x-2 pt-2">
-                        <span class="text-emerald-400 font-bold">➜</span>
-                        <span class="text-cyan-400">~</span>
-                        <span class="text-gray-200">cat focus.txt</span>
-                        <span class="w-2 h-4 bg-emerald-400 inline-block cursor-blink"></span>
+                    <p class="pl-4 flex flex-wrap gap-x-4 gap-y-1 text-gray-400">
+                        <span class="text-emerald-400">toolkitty/</span>
+                        <span class="text-cyan-400">gearwear/</span>
+                        <span class="text-blue-400">bible-reader/</span>
+                        <span class="text-amber-400">logout/</span>
+                        <span class="w-2 h-3.5 bg-emerald-400 inline-block cursor-blink self-center"></span>
                     </p>
                 </div>
             </div>
         </section>
 
-        <!-- Current Status & Active Projects Section -->
-        <section id="active-workstream" class="space-y-6 scroll-mt-24">
+        <!-- Apps Section (2x2 Grid + Compact Architecture Strip) -->
+        <section id="apps" class="space-y-5 scroll-mt-24">
             <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
                 <h2 class="text-lg sm:text-xl font-bold font-mono tracking-tight text-white flex items-center space-x-2">
                     <span class="text-emerald-400">#</span>
-                    <span>active_workstream.log</span>
+                    <span>apps</span>
                 </h2>
-                <span class="text-xs font-mono text-gray-500 whitespace-nowrap">Updated Q4 2026</span>
+                <span class="text-xs font-mono text-gray-500 whitespace-nowrap">4 active releases · Q4 2026</span>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <!-- Project Card 1: ToolKitty -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                <!-- Card 1: ToolKitty -->
                 <div class="bg-cardbg border border-cardborder rounded-2xl p-6 hover:border-emerald-500/50 transition-all duration-300 group flex flex-col justify-between">
                     <div>
                         <div class="flex items-center justify-between mb-4">
-                            <span class="px-2.5 py-1 rounded-md bg-emerald-500/10 text-emerald-400 text-xs font-mono font-medium border border-emerald-500/20">Flutter / Dart</span>
+                            <span class="px-2.5 py-1 rounded-md bg-emerald-500/10 text-emerald-400 text-xs font-mono font-medium border border-emerald-500/20">Flutter / Kotlin</span>
                             <i class="fa-solid fa-toolbox text-gray-600 group-hover:text-emerald-400 transition-colors"></i>
                         </div>
-                        <h3 class="text-lg font-bold text-white mb-2 group-hover:text-emerald-400 transition-colors">ToolKitty — Multi-Utility Suite</h3>
-                        <p class="text-gray-400 text-sm leading-relaxed mb-4">
-                            28 offline-first hardware, measurement, and productivity utilities for Android & Windows with zero account lock-in and local-only data storage.
+                        <h3 class="text-lg font-bold text-white mb-2 group-hover:text-emerald-400 transition-colors">ToolKitty — All-in-One Utility</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-5">
+                            28+ offline-first hardware, measurement, and productivity utilities for Android &amp; Windows with Quick Settings tiles and local-only storage.
                         </p>
                     </div>
                     <div class="flex items-center justify-between text-xs font-mono text-gray-500 pt-3 border-t border-gray-800">
                         <div class="flex items-center space-x-2">
                             <i class="fa-solid fa-circle text-[8px] text-emerald-500"></i>
-                            <span>v1.0 Release</span>
+                            <span>Closed Testing</span>
                         </div>
-                        <a href="/toolkitty-privacy.html" class="text-emerald-400 hover:underline">Privacy Policy →</a>
+                        <div class="flex items-center space-x-4">
+                            <!-- Uncomment when live on Google Play:
+                            <a href="https://play.google.com/store/apps/details?id=dev.sks.toolkitty" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors">Play Store ↗</a>
+                            -->
+                            <a href="/toolkitty-privacy.html" class="text-emerald-400 hover:underline">Privacy Policy →</a>
+                        </div>
                     </div>
                 </div>
 
-                <!-- Project Card 2: GearWear -->
+                <!-- Card 2: GearWear -->
                 <div class="bg-cardbg border border-cardborder rounded-2xl p-6 hover:border-cyan-500/50 transition-all duration-300 group flex flex-col justify-between">
                     <div>
                         <div class="flex items-center justify-between mb-4">
@@ -197,41 +208,51 @@
                             <i class="fa-solid fa-bicycle text-gray-600 group-hover:text-cyan-400 transition-colors"></i>
                         </div>
                         <h3 class="text-lg font-bold text-white mb-2 group-hover:text-cyan-400 transition-colors">GearWear — Bike Component Tracker</h3>
-                        <p class="text-gray-400 text-sm leading-relaxed mb-4">
-                            Offline-first bicycle and e-bike maintenance tracker with wear alerts, interactive component diagrams, quick ride logging, and on-device photo cutout.
+                        <p class="text-gray-400 text-sm leading-relaxed mb-5">
+                            Offline-first bicycle and e-bike maintenance tracker with wear alerts, interactive component pins, quick ride logging, and PDF spec exports.
                         </p>
                     </div>
                     <div class="flex items-center justify-between text-xs font-mono text-gray-500 pt-3 border-t border-gray-800">
                         <div class="flex items-center space-x-2">
                             <i class="fa-solid fa-circle text-[8px] text-cyan-500"></i>
-                            <span>Internal Testing</span>
+                            <span>Closed Testing</span>
                         </div>
-                        <a href="/gearwear-privacy.html" class="text-cyan-400 hover:underline">Privacy Policy →</a>
+                        <div class="flex items-center space-x-4">
+                            <!-- Uncomment when live on Google Play:
+                            <a href="https://play.google.com/store/apps/details?id=dev.sks.gearwear" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors">Play Store ↗</a>
+                            -->
+                            <a href="/gearwear-privacy.html" class="text-cyan-400 hover:underline">Privacy Policy →</a>
+                        </div>
                     </div>
                 </div>
 
-                <!-- Project Card 3: Bible / Text Reader -->
+                <!-- Card 3: Bible Reader -->
                 <div class="bg-cardbg border border-cardborder rounded-2xl p-6 hover:border-blue-500/50 transition-all duration-300 group flex flex-col justify-between">
                     <div>
                         <div class="flex items-center justify-between mb-4">
                             <span class="px-2.5 py-1 rounded-md bg-blue-500/10 text-blue-400 text-xs font-mono font-medium border border-blue-500/20">Flutter / SQLite</span>
                             <i class="fa-solid fa-book-open text-gray-600 group-hover:text-blue-400 transition-colors"></i>
                         </div>
-                        <h3 class="text-lg font-bold text-white mb-2 group-hover:text-blue-400 transition-colors">Offline Bible & Text Reader</h3>
-                        <p class="text-gray-400 text-sm leading-relaxed mb-4">
-                            Fast, offline-first SQLite text reader featuring eye-comfort themes, book and chapter navigation, clean public-domain texts, and synchronized audio support.
+                        <h3 class="text-lg font-bold text-white mb-2 group-hover:text-blue-400 transition-colors">Bible: KJV &amp; FIN Offline</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-5">
+                            Free, ad-free parallel text reader aligning KJV and Finnish 1933/38 (with Apocrypha), low-glare reading themes, and downloadable audio via audio.sks.dev.
                         </p>
                     </div>
                     <div class="flex items-center justify-between text-xs font-mono text-gray-500 pt-3 border-t border-gray-800">
                         <div class="flex items-center space-x-2">
                             <i class="fa-solid fa-circle text-[8px] text-blue-500"></i>
-                            <span>In Development</span>
+                            <span>Closed Testing</span>
                         </div>
-                        <a href="/bible-privacy.html" class="text-blue-400 hover:underline">Privacy Policy →</a>
+                        <div class="flex items-center space-x-4">
+                            <!-- Uncomment when public repo or Play Store link is ready:
+                            <a href="https://github.com/samisksdev" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors">Source ↗</a>
+                            -->
+                            <a href="/bible-privacy.html" class="text-blue-400 hover:underline">Privacy Policy →</a>
+                        </div>
                     </div>
                 </div>
 
-                <!-- Project Card 4: LogOut -->
+                <!-- Card 4: LogOut -->
                 <div class="bg-cardbg border border-cardborder rounded-2xl p-6 hover:border-amber-500/50 transition-all duration-300 group flex flex-col justify-between">
                     <div>
                         <div class="flex items-center justify-between mb-4">
@@ -239,45 +260,43 @@
                             <i class="fa-solid fa-moon text-gray-600 group-hover:text-amber-400 transition-colors"></i>
                         </div>
                         <h3 class="text-lg font-bold text-white mb-2 group-hover:text-amber-400 transition-colors">LogOut — Sleep &amp; Focus Soundscapes</h3>
-                        <p class="text-gray-400 text-sm leading-relaxed mb-4">
-                            Offline-first ambient soundscape app with native on-device noise synthesis, sleep timers, and a warm night-friendly palette.
+                        <p class="text-gray-400 text-sm leading-relaxed mb-5">
+                            Offline-first ambient soundscape app with on-device noise synthesis (white, pink, green, brown), background playback, and a warm low-glare palette.
                         </p>
                     </div>
                     <div class="flex items-center justify-between text-xs font-mono text-gray-500 pt-3 border-t border-gray-800">
                         <div class="flex items-center space-x-2">
                             <i class="fa-solid fa-circle text-[8px] text-amber-500"></i>
-                            <span>In Development</span>
+                            <span>Closed Testing</span>
                         </div>
-                        <a href="/logout-privacy.html" class="text-amber-400 hover:underline">Privacy Policy →</a>
+                        <div class="flex items-center space-x-4">
+                            <!-- Uncomment when live on Google Play:
+                            <a href="https://play.google.com/store/apps/details?id=dev.sks.logout" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors">Play Store ↗</a>
+                            -->
+                            <a href="/logout-privacy.html" class="text-amber-400 hover:underline">Privacy Policy →</a>
+                        </div>
                     </div>
                 </div>
+            </div>
 
-                <!-- Project Card 5: Modular Core Frameworks -->
-                <div class="bg-cardbg border border-cardborder rounded-2xl p-6 hover:border-gray-500/50 transition-all duration-300 group flex flex-col justify-between md:col-span-2">
-                    <div>
-                        <div class="flex items-center justify-between mb-4">
-                            <span class="px-2.5 py-1 rounded-md bg-gray-500/10 text-gray-300 text-xs font-mono font-medium border border-gray-500/20">Architecture & Native</span>
-                            <i class="fa-solid fa-server text-gray-600 group-hover:text-gray-300 transition-colors"></i>
-                        </div>
-                        <h3 class="text-lg font-bold text-white mb-2 group-hover:text-gray-200 transition-colors">Modular Core Frameworks</h3>
-                        <p class="text-gray-400 text-sm leading-relaxed mb-4">
-                            Building maintainable domain-driven codebases, native Kotlin/Android platform channels, and deterministic local state architectures.
-                        </p>
-                    </div>
-                    <div class="flex items-center space-x-2 text-xs font-mono text-gray-500 pt-3 border-t border-gray-800">
-                        <i class="fa-solid fa-circle text-[8px] text-gray-400"></i>
-                        <span>Status: Stable / Iterating</span>
-                    </div>
+            <!-- Compact Engineering Strip -->
+            <div class="bg-cardbg/60 border border-cardborder rounded-xl px-5 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div class="flex items-center space-x-3">
+                    <i class="fa-solid fa-layer-group text-gray-500 text-sm"></i>
+                    <span class="text-sm font-medium text-gray-200">Core Architecture &amp; Native Bridges</span>
                 </div>
+                <p class="text-xs font-mono text-gray-400">
+                    Kotlin platform channels · local SQLite · foreground services · automated release builds
+                </p>
             </div>
         </section>
 
         <!-- Contact & Connect Section -->
-        <section id="contact-section" class="space-y-6 pt-4 scroll-mt-24">
+        <section id="contact-section" class="space-y-5 pt-2 scroll-mt-24">
             <div>
                 <h2 class="text-lg sm:text-xl font-bold font-mono tracking-tight text-white flex items-center space-x-2">
                     <span class="text-emerald-400">#</span>
-                    <span>establish_connection</span>
+                    <span>connect</span>
                 </h2>
                 <p class="text-gray-400 text-sm mt-1">Get in touch for collaborations, technical inquiries, or app support.</p>
             </div>
@@ -305,7 +324,7 @@
                         </div>
                         <div>
                             <div class="text-sm font-semibold text-white">Play Store</div>
-                            <div class="text-xs text-gray-500 font-mono">Published Apps</div>
+                            <div class="text-xs text-gray-500 font-mono">Developer Profile</div>
                         </div>
                     </div>
                     <i class="fa-solid fa-arrow-up-right-from-square text-xs text-gray-600 group-hover:text-cyan-400 transition-colors"></i>
@@ -340,7 +359,6 @@
                 <a href="/gearwear-privacy.html" class="hover:text-cyan-400 transition-colors">GearWear Privacy</a>
                 <a href="/bible-privacy.html" class="hover:text-blue-400 transition-colors">Bible Privacy</a>
                 <a href="/logout-privacy.html" class="hover:text-amber-400 transition-colors">LogOut Privacy</a>
-                <span class="text-emerald-500/80">secure connection</span>
             </div>
         </div>
     </footer>
@@ -372,7 +390,7 @@
             textArea.focus();
             textArea.select();
             try {
-                var successful = document.execCommand('copy');
+                const successful = document.execCommand('copy');
                 if (successful) {
                     showToast('Copied ' + text + ' to clipboard!');
                 } else {
@@ -388,7 +406,7 @@
             const toast = document.getElementById('toast');
             const toastMessage = document.getElementById('toast-message');
             toastMessage.textContent = message;
-            
+
             toast.classList.remove('translate-y-20', 'opacity-0');
             toast.classList.add('translate-y-0', 'opacity-100');
 
