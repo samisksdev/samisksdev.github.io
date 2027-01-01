@@ -8,7 +8,7 @@
 
     <!-- Open Graph / Social Previews -->
     <meta property="og:title" content="sks.dev — Offline-First Software Utilities">
-    <meta property="og:description" content="ToolKitty, GearWear, Offline Bible Reader, and LogOut. Built with Flutter, Dart, and native Kotlin.">
+    <meta property="og:description" content="ToolKitty, GearWear, Offline Bible Reader, LogOut, and JustPaint. Built with Flutter, Dart, and native Kotlin.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://sks.dev">
 
@@ -157,20 +157,21 @@
                         <span class="text-cyan-400">gearwear/</span>
                         <span class="text-blue-400">bible-reader/</span>
                         <span class="text-amber-400">logout/</span>
+                        <span class="text-violet-400">justpaint/</span>
                         <span class="w-2 h-3.5 bg-emerald-400 inline-block cursor-blink self-center"></span>
                     </p>
                 </div>
             </div>
         </section>
 
-        <!-- Apps Section (2x2 Grid + Compact Architecture Strip) -->
+        <!-- Apps Section (Grid + Compact Architecture Strip) -->
         <section id="apps" class="space-y-5 scroll-mt-24">
             <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
                 <h2 class="text-lg sm:text-xl font-bold font-mono tracking-tight text-white flex items-center space-x-2">
                     <span class="text-emerald-400">#</span>
                     <span>apps</span>
                 </h2>
-                <span class="text-xs font-mono text-gray-500 whitespace-nowrap">4 active releases · Q4 2026</span>
+                <span class="text-xs font-mono text-gray-500 whitespace-nowrap">5 active releases · Q1 2027</span>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
@@ -277,6 +278,32 @@
                         </div>
                     </div>
                 </div>
+
+                <!-- Card 5: JustPaint -->
+                <div class="bg-cardbg border border-cardborder rounded-2xl p-6 hover:border-violet-500/50 transition-all duration-300 group flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-2.5 py-1 rounded-md bg-violet-500/10 text-violet-400 text-xs font-mono font-medium border border-violet-500/20">Flutter / Dart</span>
+                            <i class="fa-solid fa-paintbrush text-gray-600 group-hover:text-violet-400 transition-colors"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2 group-hover:text-violet-400 transition-colors">JustPaint — Retro Pixel Paint</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-5">
+                            Minimalist offline-first pixel art and drawing canvas with crisp nearest-neighbor upscaling, transparent PNG export, and local-only files.
+                        </p>
+                    </div>
+                    <div class="flex items-center justify-between text-xs font-mono text-gray-500 pt-3 border-t border-gray-800">
+                        <div class="flex items-center space-x-2">
+                            <i class="fa-solid fa-circle text-[8px] text-violet-500"></i>
+                            <span>Internal Testing</span>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <!-- Uncomment when live on Google Play:
+                            <a href="https://play.google.com/store/apps/details?id=dev.sks.justpaint" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors">Play Store ↗</a>
+                            -->
+                            <a href="/justpaint-privacy.html" class="text-violet-400 hover:underline">Privacy Policy →</a>
+                        </div>
+                    </div>
+                </div>
             </div>
 
             <!-- Compact Engineering Strip -->
@@ -352,13 +379,14 @@
     <footer class="w-full border-t border-gray-800/80 bg-darkbg py-8 mt-auto">
         <div class="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between text-xs font-mono text-gray-500 space-y-4 sm:space-y-0">
             <div>
-                © 2026 sks.dev. All rights reserved.
+                © 2027 sks.dev. All rights reserved.
             </div>
             <div class="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
                 <a href="/toolkitty-privacy.html" class="hover:text-emerald-400 transition-colors">ToolKitty Privacy</a>
                 <a href="/gearwear-privacy.html" class="hover:text-cyan-400 transition-colors">GearWear Privacy</a>
                 <a href="/bible-privacy.html" class="hover:text-blue-400 transition-colors">Bible Privacy</a>
                 <a href="/logout-privacy.html" class="hover:text-amber-400 transition-colors">LogOut Privacy</a>
+                <a href="/justpaint-privacy.html" class="hover:text-violet-400 transition-colors">JustPaint Privacy</a>
             </div>
         </div>
     </footer>
